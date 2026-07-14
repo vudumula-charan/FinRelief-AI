@@ -1,0 +1,278 @@
+# User Manual
+
+# FinRelief AI – AI Powered Debt Relief & Financial Recovery Platform
+
+## 1. Introduction
+
+FinRelief AI is an AI-powered financial recovery platform developed using React.js, FastAPI, SQLite, SQLAlchemy ORM, and Google Gemini AI. The platform helps borrowers manage loans, analyze financial health, receive AI-powered debt settlement recommendations, generate professional negotiation letters, and monitor financial progress through an interactive dashboard.
+
+---
+
+# 2. System Requirements
+
+## Software
+
+- Windows 10/11
+- Python 3.10 or above
+- Node.js 18 or above
+- Visual Studio Code
+- FastAPI
+- React.js
+- SQLite
+- Google Gemini API Key
+
+## Hardware
+
+- Intel Core i3 or above
+- 8 GB RAM (16 GB Recommended)
+- Internet Connection
+- 10 GB Free Disk Space
+
+---
+
+# 3. Installation
+
+### Step 1
+
+Download or clone the project from GitHub.
+
+### Step 2
+
+Open the project in Visual Studio Code.
+
+### Step 3
+
+Navigate to the backend folder.
+
+```bash
+cd backend
+```
+
+### Step 4
+
+Install the required Python packages.
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 5
+
+Create a `.env` file and add your Gemini API key.
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+DATABASE_URL=sqlite:///./finrelief.db
+SECRET_KEY=YOUR_SECRET_KEY
+```
+
+### Step 6
+
+Run the FastAPI backend server.
+
+```bash
+uvicorn app.main:app --reload
+```
+
+### Step 7
+
+Open a new terminal and navigate to the frontend folder.
+
+```bash
+cd frontend
+```
+
+### Step 8
+
+Install the required frontend packages.
+
+```bash
+npm install
+```
+
+### Step 9
+
+Start the React development server.
+
+```bash
+npm run dev
+```
+
+### Step 10
+
+Open the application in your browser.
+
+```
+http://localhost:5173
+```
+
+---
+
+# 4. User Registration
+
+1. Open the Register page.
+2. Enter your Full Name.
+3. Enter your Email Address.
+4. Create a Password.
+5. Click **Register**.
+
+---
+
+# 5. User Login
+
+1. Open the Login page.
+2. Enter your Email Address.
+3. Enter your Password.
+4. Click **Login**.
+
+---
+
+# 6. Dashboard
+
+After login, the dashboard provides access to:
+
+- Borrower Management
+- Loan Management
+- Financial Health Analysis
+- AI Settlement Recommendation
+- AI Negotiation Letter Generator
+- Dashboard Analytics
+- User Profile
+- Logout
+
+---
+
+# 7. Borrower Management
+
+1. Open the Borrowers page.
+2. Click Add Borrower.
+3. Enter borrower details.
+4. Save the information.
+5. View, update, or delete borrower records as needed.
+
+---
+
+# 8. Loan Management
+
+1. Open the Loan Management page.
+2. Click Add Loan.
+3. Enter the loan amount.
+4. Select the loan type.
+5. Enter the interest rate.
+6. Enter the repayment tenure.
+7. Save the loan information.
+8. View or update existing loan records.
+
+---
+
+# 9. Financial Health Analysis
+
+1. Open the Financial Health page.
+2. Enter monthly income.
+3. Enter monthly expenses.
+4. Click Analyze.
+5. View the generated financial health score and financial insights.
+
+---
+
+# 10. AI Settlement Recommendation
+
+1. Open the AI Recommendation page.
+2. Select a borrower.
+3. Click Generate Recommendation.
+4. Review the AI-generated settlement recommendation and financial recovery suggestions.
+
+---
+
+# 11. AI Negotiation Letter Generator
+
+1. Open the Negotiation Letter page.
+2. Select the borrower.
+3. Click Generate Letter.
+4. View the AI-generated professional negotiation letter.
+
+---
+
+# 12. Dashboard Analytics
+
+The Dashboard displays:
+
+- Total Borrowers
+- Total Loans
+- Outstanding Loan Amount
+- Financial Health Reports
+- AI Recommendations
+- Loan Statistics
+- Financial Analytics
+
+---
+
+# 13. User Profile
+
+The Profile page displays:
+
+- User Name
+- Email Address
+- Account Information
+
+Users can view and update their profile details.
+
+---
+
+# 14. Logout
+
+Click the Logout button to securely exit the application.
+
+---
+
+# 15. Troubleshooting
+
+## Backend Server Not Running
+
+Ensure the FastAPI backend server is running using:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+## Frontend Not Loading
+
+Verify that the React development server is running using:
+
+```bash
+npm run dev
+```
+
+## Gemini API Error
+
+- Verify the Gemini API key in the `.env` file.
+- Ensure you have an active internet connection.
+- Check that the API key is valid and active.
+
+## Database Connection Error
+
+- Verify the SQLite database configuration.
+- Ensure the database file exists.
+- Restart the backend server if required.
+
+## Login Failed
+
+- Verify your email and password.
+- Register a new account if you do not already have one.
+- Ensure the backend server is running.
+
+---
+
+# 16. Contact
+
+Project Name:
+FinRelief AI – AI Powered Debt Relief & Financial Recovery Platform
+
+Department:
+Information Technology
+
+College:
+Seshadri Rao Gudlavalleru Engineering College
+
+Academic Year:
+2026–2027
